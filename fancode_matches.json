@@ -1,6 +1,75 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:06:23 AM 08-12-2026",
-    "matches": []
+    "last update time": "11:24:11 PM 08-12-2026",
+    "matches": [
+        {
+            "event_category": "Football",
+            "match_id": "20041560_ENG",
+            "title": "DC vs SW Live Cricket: Dec 8, 08:00 PM, Squads, Venue & Videos [English]",
+            "match_name": "DC vs SW Live Cricket: Dec 8, 08:00 PM, Squads, Venue & Videos [English]",
+            "event_name": "DC vs SW Live Cricket: Dec 8, 08:00 PM, Squads, Venue & Videos",
+            "src": "https://images.fancode.com/skillup-uploads/cms-media/Sheffield-Shield-Tour-Logo.png?hash=eyJrZXkiOiJza2lsbHVwLXVwbG9hZHMvY21zLW1lZGlhL1NoZWZmaWVsZC1TaGllbGQtVG91ci1Mb2dvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozNiwiaGVpZ2h0IjozNn0sIndlYnAiOnsicXVhbGl0eSI6NjAsImxvc3NsZXNzIjpmYWxzZX19LCJvdXRwdXRGb3JtYXQiOiJ3ZWJwIn0=",
+            "team_1": "DC",
+            "team_2": "SW Live Cricket: Dec 8, 08:00 PM, Squads, Venue & Videos",
+            "status": "LIVE",
+            "startTime": "11:24:11 PM 08-12-2026",
+            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+            "dai_url": null,
+            "adfree_url": null,
+            "google_m3u8_hex": null,
+            "akamai_m3u8_hex": null
+        },
+        {
+            "event_category": "Football",
+            "match_id": "19843162_ENG",
+            "title": "AGH vs ANF Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos [English]",
+            "match_name": "AGH vs ANF Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos [English]",
+            "event_name": "AGH vs ANF Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos",
+            "src": "https://images.fancode.com/skillup-uploads/cms-media/Sheffield-Shield-Tour-Logo.png?hash=eyJrZXkiOiJza2lsbHVwLXVwbG9hZHMvY21zLW1lZGlhL1NoZWZmaWVsZC1TaGllbGQtVG91ci1Mb2dvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozNiwiaGVpZ2h0IjozNn0sIndlYnAiOnsicXVhbGl0eSI6NjAsImxvc3NsZXNzIjpmYWxzZX19LCJvdXRwdXRGb3JtYXQiOiJ3ZWJwIn0=",
+            "team_1": "AGH",
+            "team_2": "ANF Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos",
+            "status": "LIVE",
+            "startTime": "11:24:11 PM 08-12-2026",
+            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+            "dai_url": null,
+            "adfree_url": null,
+            "google_m3u8_hex": null,
+            "akamai_m3u8_hex": null
+        },
+        {
+            "event_category": "Football",
+            "match_id": "19845218_ENG",
+            "title": "HUS vs ALS Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos [English]",
+            "match_name": "HUS vs ALS Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos [English]",
+            "event_name": "HUS vs ALS Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos",
+            "src": "https://images.fancode.com/skillup-uploads/cms-media/Sheffield-Shield-Tour-Logo.png?hash=eyJrZXkiOiJza2lsbHVwLXVwbG9hZHMvY21zLW1lZGlhL1NoZWZmaWVsZC1TaGllbGQtVG91ci1Mb2dvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozNiwiaGVpZ2h0IjozNn0sIndlYnAiOnsicXVhbGl0eSI6NjAsImxvc3NsZXNzIjpmYWxzZX19LCJvdXRwdXRGb3JtYXQiOiJ3ZWJwIn0=",
+            "team_1": "HUS",
+            "team_2": "ALS Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos",
+            "status": "LIVE",
+            "startTime": "11:24:11 PM 08-12-2026",
+            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+            "dai_url": null,
+            "adfree_url": null,
+            "google_m3u8_hex": null,
+            "akamai_m3u8_hex": null
+        },
+        {
+            "event_category": "Football",
+            "match_id": "19845218_ENG",
+            "title": "SHR vs EBFC Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos [English]",
+            "match_name": "SHR vs EBFC Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos [English]",
+            "event_name": "SHR vs EBFC Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos",
+            "src": "https://images.fancode.com/skillup-uploads/cms-media/Sheffield-Shield-Tour-Logo.png?hash=eyJrZXkiOiJza2lsbHVwLXVwbG9hZHMvY21zLW1lZGlhL1NoZWZmaWVsZC1TaGllbGQtVG91ci1Mb2dvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozNiwiaGVpZ2h0IjozNn0sIndlYnAiOnsicXVhbGl0eSI6NjAsImxvc3NsZXNzIjpmYWxzZX19LCJvdXRwdXRGb3JtYXQiOiJ3ZWJwIn0=",
+            "team_1": "SHR",
+            "team_2": "EBFC Live Football: Dec 8, 09:30 PM, Squads, Venue & Videos",
+            "status": "LIVE",
+            "startTime": "11:24:11 PM 08-12-2026",
+            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+            "dai_url": null,
+            "adfree_url": null,
+            "google_m3u8_hex": null,
+            "akamai_m3u8_hex": null
+        }
+    ]
 }
