@@ -1,41 +1,6 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "08:08:55 PM 21-12-2026",
-    "matches": [
-        {
-            "event_category": "Football",
-            "match_id": "20105460_ENG",
-            "title": "GAW vs BHW Live Cricket: Dec 21, 05:00 PM, Squads, Venue & Videos [English]",
-            "match_name": "GAW vs BHW Live Cricket: Dec 21, 05:00 PM, Squads, Venue & Videos [English]",
-            "event_name": "GAW vs BHW Live Cricket: Dec 21, 05:00 PM, Squads, Venue & Videos",
-            "src": "https://images.fancode.com/skillup-uploads/cms-media/Sheffield-Shield-Tour-Logo.png?hash=eyJrZXkiOiJza2lsbHVwLXVwbG9hZHMvY21zLW1lZGlhL1NoZWZmaWVsZC1TaGllbGQtVG91ci1Mb2dvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozNiwiaGVpZ2h0IjozNn0sIndlYnAiOnsicXVhbGl0eSI6NjAsImxvc3NsZXNzIjpmYWxzZX19LCJvdXRwdXRGb3JtYXQiOiJ3ZWJwIn0=",
-            "team_1": "GAW",
-            "team_2": "BHW Live Cricket: Dec 21, 05:00 PM, Squads, Venue & Videos",
-            "status": "LIVE",
-            "startTime": "08:08:55 PM 21-12-2026",
-            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-            "dai_url": null,
-            "adfree_url": null,
-            "google_m3u8_hex": null,
-            "akamai_m3u8_hex": null
-        },
-        {
-            "event_category": "Football",
-            "match_id": "19802831_ENG",
-            "title": "ALR vs AHS Live Football: Dec 21, 08:15 PM, Squads, Venue & Videos [English]",
-            "match_name": "ALR vs AHS Live Football: Dec 21, 08:15 PM, Squads, Venue & Videos [English]",
-            "event_name": "ALR vs AHS Live Football: Dec 21, 08:15 PM, Squads, Venue & Videos",
-            "src": "https://images.fancode.com/skillup-uploads/cms-media/Sheffield-Shield-Tour-Logo.png?hash=eyJrZXkiOiJza2lsbHVwLXVwbG9hZHMvY21zLW1lZGlhL1NoZWZmaWVsZC1TaGllbGQtVG91ci1Mb2dvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozNiwiaGVpZ2h0IjozNn0sIndlYnAiOnsicXVhbGl0eSI6NjAsImxvc3NsZXNzIjpmYWxzZX19LCJvdXRwdXRGb3JtYXQiOiJ3ZWJwIn0=",
-            "team_1": "ALR",
-            "team_2": "AHS Live Football: Dec 21, 08:15 PM, Squads, Venue & Videos",
-            "status": "LIVE",
-            "startTime": "08:08:55 PM 21-12-2026",
-            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-            "dai_url": null,
-            "adfree_url": null,
-            "google_m3u8_hex": null,
-            "akamai_m3u8_hex": null
-        }
-    ]
+    "last update time": "05:43:57 AM 22-12-2026",
+    "matches": []
 }
